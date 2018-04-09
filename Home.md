@@ -18,3 +18,7 @@ You can click the button edit(the blue button) and you can change any informatio
 If you click on the filter field,a pop-up will be displayed.You can close it or open it with one click(right-click on the text field and choose the action).
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20students.gif)
 
+## 5._Paginated table_
+For making thing easier to read,the application display all the items from database in a paginated table.You can set the dimension of the page,by a simple click on the right centered combo-box,and you can navigate through pages quikly,just pressing the **next** and **prev** butons.
+
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Paginated.gif)
