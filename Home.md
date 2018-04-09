@@ -61,4 +61,11 @@ If there is an internet connection,the student will be informed via an email,if 
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Adding%20a%20mark.gif)
 
+## 12._Increasing makrs at homeworks_
+
+Click on the edit button and now you have to enter the new mark and the new observations.If the new mark is less than the old one the update did not take place.Only if the mark is higher than the older one,in database the new values will be saved.
+Take in consideration the penalties.One week after the deadline -> mark - 2pt,two weeks mark 1
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Updating%20nota.gif)
+
+
 
