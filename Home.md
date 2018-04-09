@@ -36,6 +36,7 @@ For deleting just press the red button.
 ## 7._Editing the deadline of a homework_
 When you click on a homework,you can press the blue button to edit the homework's deadline.
 The new deadline must be a number between 1 and 14 (first semester starts in week 1 and ends in week 14) , should be higher than the old one,and the modification must be realised before the deadline.
+All students will be informed through an email about the modification.
 If something went wrong,the deadline's label will be colorated in read.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Edit%20deadline.gif)
@@ -54,5 +55,10 @@ Also on this window you have the same option like on the sudent window.You can s
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20marks.gif)
 
+## 11._Add a new mark_
+Click on the button with the + icon on it,for opening the add-mark-window.There you should select a student and a homework,and you also need give a mark and some observation.Click on the ok button to save the mark.
+If there is an internet connection,the student will be informed via an email,if not,a warning message will be displayed.
+
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Adding%20a%20mark.gif)
 
 
