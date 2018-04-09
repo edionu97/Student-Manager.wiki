@@ -40,7 +40,7 @@ If something went wrong,the deadline's label will be colorated in read.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Edit%20deadline.gif)
 
-## 8._Filter by a criteria_
+## 8._Filter homeworks by a criteria_
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20homeworks.gif)
 
@@ -48,5 +48,5 @@ If something went wrong,the deadline's label will be colorated in read.
 
 Also on this window you have the same option like on the sudent window.You can select how many elements to be displayed in table,and you could very easy navigate through pages.
 
-
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Functionality%20homework.gif)
 
