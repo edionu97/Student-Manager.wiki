@@ -10,3 +10,8 @@ You can click the button edit(the blue button) and you can change any informatio
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Editing%20student.gif)
 
+## 3._Filter students by a criteria_
+
+If you click on the filter field,a pop-up will be displayed.You can close it or open it with one click(right-click on the text field and choose the action).
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20students.gif)
+
