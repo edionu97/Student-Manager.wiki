@@ -4,13 +4,16 @@ You can add a new student into database.All you have to do is to click on the ta
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Adding%20a%20student.gif)
 
-## 2._Edit information about a student_
+## 2._Edit information about a student_ 
 
 You can click the button edit(the blue button) and you can change any information about the selected student.The new information is verified and if exists any problem,the window title will become red.If you hover the window title(only if there were some errors) you will find what caused that error.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Editing%20student.gif)
 
-## 3._Filter students by a criteria_
+## 3._Delete a student_
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Deleting%20student.gif)
+
+## 4._Filter students by a criteria_
 
 If you click on the filter field,a pop-up will be displayed.You can close it or open it with one click(right-click on the text field and choose the action).
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20students.gif)
