@@ -33,3 +33,10 @@ For deleting just press the red button.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Add%20refresh%20homeworks.gif)
 
+## 7._Editing the deadline of a homework_
+When you click on a homework,you can press the blue button to edit the homework's deadline.
+The new deadline must be a number between 1 and 14 (first semester starts in week 1 and ends in week 14) , should be higher than the old one,and the modification must be realised before the deadline.
+If something went wrong,the deadline's label will be colorated in read.
+
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Edit%20deadline.gif)
+
