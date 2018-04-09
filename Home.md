@@ -1,4 +1,4 @@
-## 1._Add a student_
+## 1._Add a new student_
 
 You can add a new student into database.All you have to do is to click on the tab Add Student.You have to complete all those rectangles.After that you should click the save button,and if any of those 5 labels become red,just hover with the mouse over the label to see what went wrong.
 
