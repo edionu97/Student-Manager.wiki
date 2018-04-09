@@ -1,24 +1,26 @@
-## 1._Add a new student_
+
+### 1._Add a new student_
 
 You can add a new student into database.All you have to do is to click on the tab Add Student.You have to complete all those rectangles.After that you should click the save button,and if any of those 5 labels become red,just hover with the mouse over the label to see what went wrong.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Adding%20a%20student.gif)
 
-## 2._Edit information about a student_ 
+### 2._Edit information about a student_ 
 
 You can click the button edit(the blue button) and you can change any information about the selected student.The new information is verified and if exists any problem,the window title will become red.If you hover the window title(only if there were some errors) you will find what caused that error.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Editing%20student.gif)
 
-## 3._Delete a student_
+### 3._Delete a student_
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Deleting%20student.gif)
 
-## 4._Filter students by a criteria_
+### 4._Filter students by a criteria_
 
 If you click on the filter field,a pop-up will be displayed.You can close it or open it with one click(right-click on the text field and choose the action).
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20students.gif)
 
-## 5._Paginated table_
+### 5._Paginated table_
 For making thing easier to read,the application display all the items from database in a paginated table.You can set the dimension of the page,by a simple click on the right centered combo-box,and you can navigate through pages quikly,just pressing the **next** and **prev** butons.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Paginated.gif)
+
