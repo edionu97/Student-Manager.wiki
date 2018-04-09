@@ -76,6 +76,7 @@ Take in consideration the penalties.One week after the deadline -> mark - 2pt,tw
 ## 15._Creating PDFs_
 You can create pdfs based on statistics.All you have to do is to select the right statistic menu and to click the button create pdf.You can select the title size,page style,and the font size.You have three pdf predifined templates,one for the 
 lab marks,passed students and consciencious students.
+If any error appear,the border of the save button change its color to red.Hover with the mouse arrow over it to see the error.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/pdf.gif)
 
