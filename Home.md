@@ -50,7 +50,7 @@ Also on this window you have the same option like on the sudent window.You can s
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Functionality%20homework.gif)
 
-## 10. _Filter marks by criteria _
+## 10._Filter marks by criteria_
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20marks.gif)
 
