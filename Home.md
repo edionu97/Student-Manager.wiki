@@ -67,8 +67,11 @@ Click on the edit button and now you have to enter the new mark and the new obse
 Take in consideration the penalties.One week after the deadline -> mark - 2pt,two weeks mark 1
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Updating%20nota.gif)
 
-## 13._Paginated marks view_
+## 13._Paginated mark view_
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Prev%20next.gif)
+
+## 14._Statistics_
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Graphics.gif)
 
 
 
