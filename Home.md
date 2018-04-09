@@ -44,7 +44,7 @@ If something went wrong,the deadline's label will be colorated in read.
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Search%20homeworks.gif)
 
-## .8_Paginated homework table_
+## .8 _Paginated homework table_
 
 Also on this window you have the same option like on the sudent window.You can select how many elements to be displayed in table,and you could very easy navigate through pages.
 
