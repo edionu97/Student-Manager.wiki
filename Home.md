@@ -24,3 +24,11 @@ For making thing easier to read,the application display all the items from datab
 
 ![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Paginated.gif)
 
+## 6._Add a new homework_
+You can add a new homework.If the new homework is sucessfuly added all students from databased are notified via an email about the modification.
+When you add a new homework,some errors could appear(Deadline is not in {1,..,14} or Duplicated id).You can quickly find what went wrong,hovering with the mouse arrow over the red lable(s).
+Pressing the button with the + icon will save the new homework into database.
+If there is no internet,a message will apear in top of the window.
+
+![](https://github.com/edionu97/Student-Manager/blob/master/Images/Images/Add%20refresh%20homeworks.gif)
+
